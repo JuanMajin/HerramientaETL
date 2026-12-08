@@ -1,0 +1,12 @@
+# Trabajar tablas (DataFrames)
+pandas
+# Conexión entre Python y la base de datos
+sqlalchemy
+# Conector de SQL Server (usa el driver ODBC de Windows)
+pyodbc
+# Leer configuracion.yml
+pyyaml
+# Gráficas del módulo de reportes
+matplotlib
+# Exportar los reportes a Excel
+openpyxl

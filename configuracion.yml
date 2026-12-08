@@ -1,0 +1,28 @@
+# Driver ODBC instalado en tu PC. Para verlo: busca "Orígenes de datos ODBC" en
+# Windows -> pestaña "Controladores". Suele ser 17 o 18.
+driver: ODBC Driver 18 for SQL Server
+
+# Datos para conectarnos a la base ORIGEN (AdventureWorks transaccional / OLTP)
+origen:
+  # El "Server name" que usas al conectarte en SQL Server Management Studio (SSMS)
+  # Ejemplos: localhost   localhost\SQLEXPRESS   MI-PC\SQLEXPRESS
+  servidor: DESKTOP-MEVUJ35
+  # Nombre de tu base AdventureWorks tal como aparece en SSMS
+  base_datos: AdventureWorks2025
+  # true = entrar con tu usuario de Windows (lo más común en el PC de uno)
+  # false = entrar con usuario y contraseña de SQL Server (por ejemplo "sa")
+  autenticacion_windows: true
+  usuario: sa
+  contrasena: tu_clave
+
+# Datos para conectarnos a la base DESTINO (la bodega, vacía al inicio)
+bodega:
+  servidor: DESKTOP-MEVUJ35
+  # Créala vacía en SSMS:  CREATE DATABASE bodega_adventureworks;
+  base_datos: bodega_adventureworks
+  autenticacion_windows: true
+  usuario: sa
+  contrasena: tu_clave
+
+# true = recarga todo aunque no haya datos nuevos; false = solo si hay nuevos
+forzar_carga: false
